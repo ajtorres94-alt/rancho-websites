@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kyma Greek Taverna · Sample site by Rancho Websites</title>
+<meta name="description" content="Sample restaurant website designed by Rancho Websites. Kyma Greek Taverna is a fictional business.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --white:#F6F8FA; --aegean:#0D4F8B; --deep:#0A2E4F; --olive:#6E7B3B; --sun:#E3A73C; --stone:#5D6873; --line:#DCE3EA;
+  --display:"Marcellus","Times New Roman",serif; --body:"Figtree",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--deep);font-family:var(--body);font-size:16px;line-height:1.65}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.ribbon{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding-block:8px}
+.ribbon b,.ribbon a{color:var(--sun)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.logo{font-family:var(--display);font-size:28px;letter-spacing:.24em;color:var(--aegean)}
+.logo span{font-family:var(--body);font-size:12px;letter-spacing:.2em;display:block;color:var(--stone);text-transform:uppercase}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{color:var(--deep);text-decoration:none;font-weight:500}
+.nav a:hover,.nav a:focus-visible{color:var(--aegean);text-decoration:underline}
+.btn{display:inline-block;background:var(--aegean);color:#fff;padding:12px 24px;border-radius:4px;text-decoration:none;font:600 15px var(--body);border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--aegean);box-shadow:inset 0 0 0 1.5px var(--aegean)}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-block:32px 64px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,6.5vw,76px);line-height:1.02;margin:0 0 20px;text-wrap:balance}
+.hero p{font-size:18px;color:var(--stone);max-width:44ch;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arch{aspect-ratio:4/5;max-width:100%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#5FA3D9 0%,#9CC8EA 46%,var(--aegean) 46.5%,var(--deep) 100%);position:relative;overflow:hidden;border:10px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.arch .sun{position:absolute;width:22%;aspect-ratio:1;border-radius:50%;background:var(--sun);left:60%;top:24%}
+.arch .wave{position:absolute;left:-10%;right:-10%;height:6%;border-radius:50%;background:rgba(255,255,255,.18)}
+.meander{height:22px;background:
+  linear-gradient(var(--aegean) 0 0) 0 0/100% 3px no-repeat,
+  linear-gradient(var(--aegean) 0 0) 0 100%/100% 3px no-repeat,
+  repeating-linear-gradient(90deg,var(--aegean) 0 3px,transparent 3px 22px);
+  opacity:.85}
+section{padding-block:72px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(32px,5vw,48px);margin:0 0 8px;line-height:1.1;text-wrap:balance}
+.eyebrow{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);font-weight:600;margin:0 0 8px}
+.lede{color:var(--stone);max-width:60ch;margin:0 0 40px}
+.courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.course h3{font-family:var(--display);font-weight:400;font-size:24px;margin:0;color:var(--aegean)}
+.course .gr{font-size:13px;color:var(--stone);letter-spacing:.1em;margin:0 0 12px;display:block}
+.dish{padding-block:12px;border-top:1px solid var(--line)}
+.dish .top{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.dish .top span:last-child{font-variant-numeric:tabular-nums;color:var(--aegean)}
+.dish p{margin:2px 0 0;font-size:14px;color:var(--stone)}
+.story{background:var(--aegean);color:#fff}
+.story .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start}
+.story h2{color:#fff}
+.story p{color:#DCE9F5;margin:0 0 16px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.fact{border-top:2px solid var(--sun);padding-top:10px}
+.fact b{font-family:var(--display);font-size:32px;font-weight:400;display:block;color:#fff}
+.fact span{font-size:13px;color:#BFD6EC}
+.reserve .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0;font-variant-numeric:tabular-nums}
+dt{font-weight:600}
+dd{margin:0;color:var(--stone)}
+form{display:grid;gap:14px;border:1px solid var(--line);background:#fff;padding:28px;border-radius:4px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input,select{font:16px var(--body);padding:10px 12px;border:1px solid #C3CED9;border-radius:4px;background:#fff;color:var(--deep)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ok{color:var(--olive);font-weight:600;margin:0}
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:var(--stone)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b,footer a{color:var(--aegean)}
+@media (max-width:800px){
+  .hero,.story .wrap,.reserve .wrap,.courses{grid-template-columns:1fr}
+  .arch{max-width:340px;justify-self:center;width:100%}
+  .row{grid-template-columns:1fr 1fr}
+}
+</style></head><body>
+
+<div class="ribbon"><div class="wrap">Sample website · Designed by <a href="../../">Rancho Websites</a> · <a href="tel:+19512515017" style="white-space:nowrap">951-251-5017</a></div></div>
+<div class="wrap nav">
+  <div class="logo">ΚΥΜΑ<span>Greek Taverna</span></div>
+  <ul><li><a href="#menu">Menu</a></li><li><a href="#story">Our story</a></li><li><a href="#reserve">Reservations</a></li></ul>
+</div>
+
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Taverna · Corona, CA</p>
+    <h1>The island table, an hour from the coast.</h1>
+    <p>Whole grilled branzino, lamb from the spit, and olive oil from our family's grove on Crete. Bring the whole family; we'll keep the plates coming.</p>
+    <div class="cta"><a class="btn" href="#reserve">Reserve a table</a><a class="btn ghost" href="#menu">View menu</a></div>
+  </div>
+  <div class="arch" role="img" aria-label="Arched window looking out at the sea and sun">
+    <div class="sun"></div>
+    <div class="wave" style="top:56%"></div><div class="wave" style="top:68%"></div><div class="wave" style="top:80%"></div>
+  </div>
+</div>
+<div class="meander" aria-hidden="true"></div>
+
+<section id="menu"><div class="wrap">
+  <p class="eyebrow">ΤΟ ΜΕΝΟΥ · THE MENU</p>
+  <h2>Meze, mains and something sweet</h2>
+  <p class="lede">Order a few mezedes to share, then a main each. Our pita is baked in the wood oven throughout service.</p>
+  <div class="courses">
+    <div class="course">
+      <h3>Mezedes</h3><span class="gr">ΜΕΖΕΔΕΣ · TO SHARE</span>
+      <div class="dish"><div class="top"><span>Trio of Spreads</span><span>$14</span></div><p>Tzatziki, melitzanosalata, htipiti, warm pita</p></div>
+      <div class="dish"><div class="top"><span>Saganaki</span><span>$13</span></div><p>Kefalograviera flamed with brandy, lemon</p></div>
+      <div class="dish"><div class="top"><span>Grilled Octopus</span><span>$19</span></div><p>Red wine vinegar, capers, fava purée</p></div>
+      <div class="dish"><div class="top"><span>Spanakopita</span><span>$11</span></div><p>Spinach, feta, dill, hand-rolled phyllo</p></div>
+    </div>
+    <div class="course">
+      <h3>Kyria</h3><span class="gr">ΚΥΡΙΑ · MAINS</span>
+      <div class="dish"><div class="top"><span>Lamb Kleftiko</span><span>$32</span></div><p>Slow-baked shoulder, lemon potatoes, oregano</p></div>
+      <div class="dish"><div class="top"><span>Whole Branzino</span><span>$36</span></div><p>Charcoal-grilled, ladolemono, horta</p></div>
+      <div class="dish"><div class="top"><span>Moussaka</span><span>$24</span></div><p>Eggplant, spiced beef, béchamel baked to order</p></div>
+      <div class="dish"><div class="top"><span>Chicken Souvlaki</span><span>$22</span></div><p>Two skewers, rice pilaf, Greek salad</p></div>
+    </div>
+    <div class="course">
+      <h3>Glyka</h3><span class="gr">ΓΛΥΚΑ · DESSERT</span>
+      <div class="dish"><div class="top"><span>Loukoumades</span><span>$10</span></div><p>Honey doughnuts, walnuts, cinnamon</p></div>
+      <div class="dish"><div class="top"><span>Galaktoboureko</span><span>$11</span></div><p>Semolina custard in phyllo, orange syrup</p></div>
+      <div class="dish"><div class="top"><span>Greek Yogurt</span><span>$8</span></div><p>Thyme honey, toasted almonds</p></div>
+      <div class="dish"><div class="top"><span>Greek Coffee</span><span>$5</span></div><p>Brewed in a briki, served with loukoumi</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="story" class="story"><div class="wrap">
+  <div><p class="eyebrow" style="color:var(--sun)">Our story</p><h2>Three generations at the grill</h2></div>
+  <div>
+    <p>Yiayia Eleni ran a seaside taverna in Chania for thirty years. Her grandchildren brought the recipes to the Inland Empire and opened Kyma in 2014.</p>
+    <p>We still press our own olive oil, cure our own olives, and close on Mondays so the family can eat together.</p>
+    <div class="facts">
+      <div class="fact"><b>1962</b><span>First taverna opens in Chania</span></div>
+      <div class="fact"><b>14 hrs</b><span>Lamb on the spit every Sunday</span></div>
+      <div class="fact"><b>60</b><span>Seats, plus the patio</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="reserve" class="reserve"><div class="wrap">
+  <div>
+    <p class="eyebrow">Find us</p>
+    <h2>Hours &amp; location</h2>
+    <dl>
+      <dt>Mon</dt><dd>Closed</dd>
+      <dt>Tue – Thu</dt><dd>4:00 – 9:30 pm</dd>
+      <dt>Fri – Sat</dt><dd>12:00 – 10:30 pm</dd>
+      <dt>Sun</dt><dd>12:00 – 9:00 pm · Lamb on the spit</dd>
+    </dl>
+    <p style="margin-top:24px"><b>Downtown Corona</b><br>(951) 555-0187<br>Patio is dog-friendly.</p>
+  </div>
+  <form id="res" novalidate>
+    <h3 style="font-family:var(--display);font-weight:400;font-size:28px;margin:0">Reserve a table</h3>
+    <label for="r-name">Name<input id="r-name" autocomplete="name"></label>
+    <div class="row">
+      <label for="r-date">Date<input id="r-date" type="date"></label>
+      <label for="r-time">Time<select id="r-time"><option>5:00 pm</option><option>6:00 pm</option><option>7:00 pm</option><option>8:00 pm</option></select></label>
+      <label for="r-size">Guests<select id="r-size"><option>2</option><option>4</option><option>6</option><option>8+</option></select></label>
+    </div>
+    <label for="r-phone">Phone<input id="r-phone" type="tel" autocomplete="tel"></label>
+    <button class="btn" type="submit">Request reservation</button>
+    <p class="ok" id="r-ok" hidden>Thank you! On a live site this books the table and texts a confirmation.</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© Kyma Greek Taverna (sample business)</span>
+  <span>Website by <a href="../../">Rancho Websites</a> · 951-251-5017</span>
+</div></footer>
+<script>
+document.getElementById('res').addEventListener('submit',e=>{e.preventDefault();document.getElementById('r-ok').hidden=false;});
+</script>
+</body></html>
